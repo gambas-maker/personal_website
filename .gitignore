@@ -1,0 +1,6 @@
+# Ignore env files
+.env
+venv/
+repo_clone/
+__pycache__/
+*.pyc
